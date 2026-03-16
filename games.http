@@ -1,0 +1,29 @@
+
+GET http://localhost:5093/games
+
+###
+GET http://localhost:5093/games/1
+
+
+###
+POST http://localhost:5093/games
+Content-Type: application/json
+
+{
+    "name": "new1",
+    "genreId": 3,
+    "releaseDate": "2011-05-11"
+}
+
+###
+PUT http://localhost:5093/games/12
+Content-Type: application/json
+
+{
+    "name": "Knight Fantasy",
+    "genreId": 4,
+    "releaseData": "2092-06-12"
+}
+
+###
+DELETE http://localhost:5093/games/10
